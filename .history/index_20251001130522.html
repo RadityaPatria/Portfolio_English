@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Raditya Rahmatullah M.P — Portfolio</title>
+    <meta name="description" content="Portfolio of Raditya Rahmatullah M.P — technology, projects, reflections, and contact." />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Sticky Glass Navbar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="brand" aria-label="Homepage">RRMP</a>
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+          </button>
+          <ul class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#reflections">Reflections</a></li>
+            <li><a href="#contact" class="btn btn-accent">Get in Touch</a></li>
+            <li><button id="dark-mode-toggle" class="btn btn-ghost">Toggle Dark Mode</button></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="home" class="section hero fade-section">
+        <div class="container hero-grid">
+          <div class="hero-text reveal stagger"> 
+            <h1 class="title text-balance">Hi, I’m <span class="gradient-text">Raditya Rahmatullah M.P</span></h1>
+            <p class="subtitle">Welcome to My Portfolio</p>
+            <p class="quote typing" data-text='"Technology is not just about coding, it&apos;s about creating impact."'></p>
+            <div class="hero-ctas">
+              <a href="#contact" class="btn btn-primary">Get in Touch</a>
+              <a href="#projects" class="btn btn-ghost">View Projects</a>
+            </div>
+          </div>
+          <div class="hero-media reveal">
+            <div class="portrait-frame animated-frame" id="hero-portrait">
+              <img src="assets/profile.jpg" alt="Portrait of Raditya Rahmatullah M.P" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section fade-section">
+        <div class="container">
+          <h2 class="section-title">About Me</h2>
+          <div class="about-grid">
+            <div class="about-media reveal">
+              <div class="card glass p-0">
+                <img src="assets/profile.jpg" alt="Raditya profile" class="about-photo" />
+              </div>
+            </div>
+            <div class="about-content reveal">
+              <p class="about-text">I am currently pursuing a degree in Informatics Engineering at Universitas Airlangga, where I'm honing my technical expertise and exploring innovative solutions in the digital realm.</p>
+              <p class="about-text">My primary passions lie in leveraging technology for meaningful advancements and engaging in community service initiatives that drive positive change.</p>
+              <p class="about-text">Aspiring to excel in the tech industry, my ultimate ambition is to assume a leadership role as a Project Manager, orchestrating teams to deliver impactful projects.</p>
+              <div class="skills-section">
+                <h3>My Skills</h3>
+                <ul class="skills-list">
+                  <li><span class="skill-icon">🌐</span> HTML</li>
+                  <li><span class="skill-icon">🎨</span> CSS</li>
+                  <li><span class="skill-icon">⚙️</span> JavaScript</li>
+                  <li><span class="skill-icon">🔗</span> Laravel</li>
+                  <li><span class="skill-icon">🚀</span> Go</li>
+                  <li><span class="skill-icon">🦋</span> Flutter</li>
+                </ul>
+              </div>
+              <div class="about-actions">
+                <a class="btn btn-primary" target="_blank" rel="noopener noreferrer"
+                   href="https://drive.google.com/file/d/15KHDa_wH9c2PGSCldUEH82VID6JHAvWC/view?usp=drivesdk">Self-Intro Video</a>
+                <a class="btn btn-ghost" target="_blank" rel="noopener noreferrer"
+                   href="https://www.linkedin.com/in/raditya-rahmatullah-mochamad-patria-884ab5287">LinkedIn</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resume -->
+      <section id="resume" class="section fade-section">
+        <div class="container resume-container">
+          <h2 class="section-title">Resume / CV</h2>
+          <div class="resume-summary reveal">
+            <h3>Quick Summary</h3>
+            <ul>
+              <li><strong>Education:</strong> Informatics Engineering, Universitas Airlangga (Ongoing)</li>
+              <li><strong>Skills:</strong> HTML, CSS, JavaScript, Laravel, Go, Flutter, Project Management, Technology Development, Community Service</li>
+              <li><strong>Experience:</strong> Involved in various student organizations, tech projects, and community initiatives that foster innovation and collaboration</li>
+              <li><strong>Goals:</strong> To become a Project Manager in the tech sector, leading teams to create solutions that make a real difference</li>
+              <li><strong>Achievements:</strong> Participated in hackathons, led student committees, and contributed to open-source projects</li>
+            </ul>
+            <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Full CV</a>
+          </div>
+          <div class="resume-embed-wrapper reveal">
+            <object data="assets/cv.pdf" type="application/pdf" class="resume-embed" aria-label="CV PDF">
+              <p>Your browser can’t display the PDF. <a class="link" href="assets/cv.pdf" target="_blank" rel="noopener noreferrer">Open CV</a>.</p>
+            </object>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section fade-section">
+        <div class="container">
+          <h2 class="section-title">My Projects</h2>
+          <div class="projects-grid reveal stagger">
+            <article class="project-card glass tilt">
+              <img src="assets/project1.jpg" alt="Project 1 preview" class="project-img" />
+              <div class="project-body">
+                <h3>Project One</h3>
+                <p>Futuristic landing page with glassmorphism and smooth interactions.</p>
+              </div>
+            </article>
+            <article class="project-card glass tilt">
+              <img src="assets/project2.jpg" alt="Project 2 preview" class="project-img" />
+              <div class="project-body">
+                <h3>Project Two</h3>
+                <p>Responsive dashboard prototype with dark theme and charts.</p>
+              </div>
+            </article>
+            <article class="project-card glass tilt">
+              <img src="assets/project3.jpg" alt="Project 3 preview" class="project-img" />
+              <div class="project-body">
+                <h3>Project Three</h3>
+                <p>Mobile-first app UI exploration with accessibility focus.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reflections -->
+      <section id="reflections" class="section fade-section">
+        <div class="container">
+          <h2 class="section-title">Reflections</h2>
+          <div class="reflections-grid stagger reveal">
+            <article class="reflection-card glass">
+              <div class="reflection-header">
+                <span class="reflection-icon">📚</span>
+                <h3>Experience</h3>
+              </div>
+              <p>Embarking on a journey of continuous learning while forging valuable networks has profoundly enhanced both my technical proficiency and interpersonal abilities. This synergistic approach has not only broadened my horizons but also equipped me with the tools to navigate complex challenges in dynamic environments.</p>
+            </article>
+            <article class="reflection-card glass">
+              <div class="reflection-header">
+                <span class="reflection-icon">⚠️</span>
+                <h3>Challenges</h3>
+              </div>
+              <p>Navigating the intricacies of time management and establishing precise priorities remains my foremost hurdles. Through strategic planning and adaptive techniques, I've transformed these obstacles into catalysts for efficiency, fostering a more balanced and productive lifestyle.</p>
+            </article>
+            <article class="reflection-card glass">
+              <div class="reflection-header">
+                <span class="reflection-icon">🏆</span>
+                <h3>Highlights</h3>
+              </div>
+              <p>Cherishing numerous pivotal moments from academic endeavors to active participation in student organizations. These experiences, ranging from collaborative innovations to leadership roles, have indelibly shaped my perspective and fueled my enthusiasm for collective progress.</p>
+            </article>
+          </div>
+
+          <div class="reflection-gallery reveal stagger" aria-label="Experience photos">
+            <figure class="gallery-item">
+              <img class="gallery-img" src="assets/project1.jpg" alt="Team collaboration photo" data-lightbox />
+              <figcaption>Team collaboration</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img class="gallery-img" src="assets/project2.jpg" alt="Campus event photo" data-lightbox />
+              <figcaption>Campus event</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img class="gallery-img" src="assets/project3.jpg" alt="UI project work-in-progress" data-lightbox />
+              <figcaption>UI project</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section fade-section">
+        <div class="container">
+          <h2 class="section-title">Get in Touch</h2>
+          <div class="contact-grid">
+            <form id="contactForm" novalidate class="card glass reveal" aria-labelledby="contact-title">
+              <div class="form-grid">
+                <label>
+                  <span>Name</span>
+                  <input type="text" name="name" placeholder="Your name" required />
+                  <small class="error" aria-live="polite"></small>
+                </label>
+                <label>
+                  <span>Email</span>
+                  <input type="email" name="email" placeholder="you@example.com" required />
+                  <small class="error" aria-live="polite"></small>
+                </label>
+                <label class="full">
+                  <span>Message</span>
+                  <textarea name="message" placeholder="Write your message..." rows="5" required></textarea>
+                  <small class="error" aria-live="polite"></small>
+                </label>
+              </div>
+              <button type="submit" class="btn btn-primary">Let’s Talk</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <aside class="card glass contact-info reveal">
+              <ul class="contact-list">
+                <li><strong>Email:</strong> <a class="link" href="mailto:raditya.rmp@gmail.com">raditya.rmp@gmail.com</a></li>
+                <li><strong>LinkedIn:</strong> <a class="link" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/raditya-rahmatullah-mochamad-patria-884ab5287">Profile</a></li>
+                <li><strong>Instagram:</strong> <span>coming soon</span></li>
+              </ul>
+              <div class="qr">
+                <img src="assets/qrcode.jpg" alt="WhatsApp contact QR code" />
+                <p class="muted">Scan to reach me on WhatsApp</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Raditya Rahmatullah M.P. All rights reserved.</p>
+        <button id="back-to-top" class="btn btn-ghost">Back to Top</button>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

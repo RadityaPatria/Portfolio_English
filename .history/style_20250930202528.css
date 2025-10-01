@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Personal Portfolio</title>
+
+    <!-- Fonts: One for headings, one for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <header class="site-header" id="site-header" role="banner" aria-label="Primary">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Home">MyPortfolio</a>
+
+        <nav class="nav" aria-label="Main navigation">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+          </button>
+          <ul id="nav-menu" class="nav-menu">
+            <li><a href="#home" class="nav-link" data-nav>Home</a></li>
+            <li><a href="#about" class="nav-link" data-nav>About</a></li>
+            <li><a href="#resume" class="nav-link" data-nav>Resume</a></li>
+            <li><a href="#projects" class="nav-link" data-nav>Projects</a></li>
+            <li><a href="#reflections" class="nav-link" data-nav>Reflections</a></li>
+            <li><a href="#contact" class="nav-link" data-nav>Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <!-- Hero -->
+      <section class="hero reveal" aria-labelledby="hero-title">
+        <video class="hero-video" src="assets/hero.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="container hero-content glass neo">
+          <h1 id="hero-title" class="hero-title">
+            <span class="typing"
+              data-phrases='["Hi, I&apos;m Alex — Building thoughtful products with code","Designing future-forward interfaces"]'
+              data-speed="26"
+              data-back-speed="18"
+              data-delay="1200"
+              data-pause="1600"
+              data-loop="true"
+            ></span>
+          </h1>
+
+          <p class="hero-quote">
+            <span class="typing"
+              data-phrases='["“Simplicity is the soul of efficiency.”"]'
+              data-speed="28"
+              data-delay="800"
+              data-loop="false"
+            ></span>
+          </p>
+          <p class="hero-intro">
+            I’m a Computer Science student passionate about front-end engineering, clean design, and meaningful user experiences.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section reveal" aria-labelledby="about-title">
+        <div class="container grid-2">
+          <div class="glass neo" style="padding:16px; border-radius: var(--radius);">
+            <h2 id="about-title" class="section-title">About Me</h2>
+            <p class="muted">
+              I’m Alex, a CS major with interests in web development, UI engineering, and human-centered design. My goal is to create accessible,
+              performant, and delightful digital products.
+            </p>
+            <ul class="about-list">
+              <li><strong>Major:</strong> Computer Science</li>
+              <li><strong>Interests:</strong> Front-end, UX, Accessibility, Performance</li>
+              <li><strong>Goals:</strong> Ship impactful products and keep learning</li>
+            </ul>
+            <div class="about-links">
+              <a class="btn btn-primary" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noopener noreferrer" aria-label="Self-introduction video on YouTube">Intro Video</a>
+              <a class="btn btn-outline" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn</a>
+            </div>
+          </div>
+          <div class="about-media">
+            <img src="assets/profile.jpg" alt="Profile photo" class="profile-img" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Resume -->
+      <section id="resume" class="section reveal" aria-labelledby="resume-title">
+        <div class="container">
+          <h2 id="resume-title" class="section-title">Resume</h2>
+          <p class="muted">You can view or download my latest CV here.</p>
+          <div class="resume-embed glass">
+            <object data="assets/resume.pdf" type="application/pdf" aria-label="Embedded resume PDF">
+              <p>Your browser doesn’t support PDF embedding. <a href="assets/resume.pdf" target="_blank" rel="noopener">Open the PDF</a>.</p>
+            </object>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section reveal" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="projects-title" class="section-title">Projects at Universitas Airlangga</h2>
+            <p class="muted">A visual showcase of selected works. Explore more resources via the links.</p>
+          </div>
+
+          <div class="projects-carousel">
+            <button class="carousel-btn prev" aria-label="Previous projects" data-prev>&larr;</button>
+            <div class="projects-track" id="projects-track" tabindex="0" aria-roledescription="carousel" aria-label="Projects">
+              <!-- Project 1 -->
+              <article class="project-card" data-tilt>
+                <img src="assets/project1.jpg" alt="Project 1 preview" class="project-img" />
+                <div class="project-content">
+                  <h3 class="project-title">Campus Navigator</h3>
+                  <p class="project-desc">A responsive campus map with accessibility-first design, built using semantic HTML, CSS Grid, and vanilla JS.</p>
+                  <a class="project-link" href="https://drive.google.com" target="_blank" rel="noopener noreferrer">View resources</a>
+                </div>
+              </article>
+
+              <!-- Project 2 -->
+              <article class="project-card" data-tilt>
+                <img src="assets/project2.jpg" alt="Project 2 preview" class="project-img" />
+                <div class="project-content">
+                  <h3 class="project-title">Uni Events Hub</h3>
+                  <p class="project-desc">Event aggregator with filtering and offline-ready caching. Focused on performance and smooth UX.</p>
+                  <a class="project-link" href="https://drive.google.com" target="_blank" rel="noopener noreferrer">View resources</a>
+                </div>
+              </article>
+
+              <!-- Project 3 -->
+              <article class="project-card" data-tilt>
+                <img src="assets/project3.jpg" alt="Project 3 preview" class="project-img" />
+                <div class="project-content">
+                  <h3 class="project-title">Study Planner</h3>
+                  <p class="project-desc">Lightweight planner with drag-and-drop scheduling and local persistence.</p>
+                  <a class="project-link" href="https://drive.google.com" target="_blank" rel="noopener noreferrer">View resources</a>
+                </div>
+              </article>
+
+              <!-- Project 4 -->
+              <article class="project-card" data-tilt>
+                <img src="assets/project4.jpg" alt="Project 4 preview" class="project-img" />
+                <div class="project-content">
+                  <h3 class="project-title">Research Portfolio</h3>
+                  <p class="project-desc">A minimalist portfolio template optimized for readability and quick scanning.</p>
+                  <a class="project-link" href="https://drive.google.com" target="_blank" rel="noopener noreferrer">View resources</a>
+                </div>
+              </article>
+
+              <!-- Project 5 -->
+              <article class="project-card" data-tilt>
+                <img src="assets/project5.jpg" alt="Project 5 preview" class="project-img" />
+                <div class="project-content">
+                  <h3 class="project-title">Airlangga Food Finder</h3>
+                  <p class="project-desc">Finder app with geo tagging and simple recommendations, built with a mobile-first approach.</p>
+                  <a class="project-link" href="https://drive.google.com" target="_blank" rel="noopener noreferrer">View resources</a>
+                </div>
+              </article>
+            </div>
+            <button class="carousel-btn next" aria-label="Next projects" data-next>&rarr;</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reflections -->
+      <section id="reflections" class="section reveal" aria-labelledby="reflections-title">
+        <div class="container narrow">
+          <h2 id="reflections-title" class="section-title">Reflections</h2>
+          <ul class="timeline" aria-label="Learning journey timeline">
+            <li class="timeline-item">
+              <div class="timeline-icon" aria-hidden="true">🌱</div>
+              <div class="timeline-content">
+                <h3>Foundations</h3>
+                <p class="muted">Mastered HTML, CSS, and semantic best practices. Built accessible layouts and clean UI components.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-icon" aria-hidden="true">⚙️</div>
+              <div class="timeline-content">
+                <h3>JavaScript Growth</h3>
+                <p class="muted">Deepened understanding of state, DOM, performance, and micro-interactions for delightful UX.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-icon" aria-hidden="true">🧭</div>
+              <div class="timeline-content">
+                <h3>Design Systems</h3>
+                <p class="muted">Adopted tokens, responsive patterns, and accessibility to ship cohesive interfaces.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-icon" aria-hidden="true">🚀</div>
+              <div class="timeline-content">
+                <h3>Projects & Impact</h3>
+                <p class="muted">Shipped real tools, gathered feedback, and iterated quickly to improve reliability and usability.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section reveal" aria-labelledby="contact-title">
+        <div class="container grid-2">
+          <div>
+            <h2 id="contact-title" class="section-title">Contact</h2>
+            <p class="muted">Let’s connect—email me or drop a message. I’m open to collaborations and opportunities.</p>
+            <ul class="contact-list">
+              <li><strong>Email:</strong> <a href="mailto:alex@example.com">alex@example.com</a></li>
+              <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">linkedin.com/in/yourname</a></li>
+              <li><strong>WhatsApp:</strong> <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">+62 812-3456-7890</a></li>
+            </ul>
+            <div class="contact-quick">
+              <a class="icon-badge email" href="mailto:alex@example.com" aria-label="Email">
+                <span aria-hidden="true">✉️</span><span class="label">Email</span>
+              </a>
+              <a class="icon-badge linkedin" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <span aria-hidden="true">🔗</span><span class="label">LinkedIn</span>
+              </a>
+              <a class="icon-badge whatsapp" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <span aria-hidden="true">💬</span><span class="label">WhatsApp</span>
+              </a>
+              <figure class="qr">
+                <img src="assets/qrcode.png" alt="QR code for quick contact" />
+                <figcaption class="muted">Scan to connect instantly</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form glass neo" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+              <small class="error" data-error-for="name"></small>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              <small class="error" data-error-for="email"></small>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="How can I help?" required></textarea>
+              <small class="error" data-error-for="message"></small>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> Alex. All rights reserved.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

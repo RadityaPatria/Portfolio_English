@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portofolio | Nama Anda</title>
+  <meta name="description" content="Portofolio interaktif: profil, resume, proyek Universitas Airlangga, refleksi, dan kontak." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" aria-label="Navigasi utama">
+    <a href="#home" class="brand" aria-label="Beranda">NA</a>
+
+    <nav class="nav" aria-label="Menu">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul id="nav-list" class="nav-list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#reflections" class="nav-link">Reflections</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="theme-toggle" class="btn ghost" aria-label="Toggle tema">🌓</button>
+  </header>
+
+  <main id="home" class="hero" style="--hero-image: url('assets/hero.jpg');">
+    <div class="hero-overlay" role="img" aria-label="Foto HD latar belakang"></div>
+    <section class="hero-content">
+      <p class="eyebrow">Selamat Datang</p>
+      <h1 class="title text-balance">Halo, saya <span class="accent">Nama Anda</span></h1>
+      <blockquote class="quote">"Membangun solusi bermakna melalui desain dan teknologi."</blockquote>
+      <p class="intro">Short welcome message: tuliskan perkenalan singkat Anda di sini.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn primary">Lihat Proyek</a>
+        <a href="#about" class="btn">Tentang Saya</a>
+      </div>
+    </section>
+  </main>
+
+  <section id="about" class="section container">
+    <header class="section-header reveal">
+      <h2 class="section-title">About</h2>
+      <p class="section-subtitle">Biografi, jurusan, minat, dan tujuan</p>
+    </header>
+
+    <div class="grid-2 reveal">
+      <div>
+        <h3>Biografi</h3>
+        <p>Tulis biografi singkat Anda. Ceritakan perjalanan Anda hingga di Universitas Airlangga, pengalaman organisasi, dan nilai yang Anda pegang.</p>
+
+        <h3>Jurusan & Minat</h3>
+        <ul class="checklist">
+          <li><strong>Jurusan:</strong> [contoh: Sistem Informasi]</li>
+          <li><strong>Minat:</strong> UI/UX, Web Development, Data, dsb.</li>
+          <li><strong>Tujuan:</strong> Menjadi [role] yang berdampak.</li>
+        </ul>
+
+        <div class="links">
+          <a class="btn accent" href="https://youtu.be/xxxxxxxx" target="_blank" rel="noopener noreferrer">Video Perkenalan</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/username" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="collage">
+         Ganti src ke foto Anda di folder assets/ 
+        <img src="assets/profile-1.jpg" alt="Profil 1" loading="lazy"
+             onerror="this.onerror=null;this.src='https://picsum.photos/seed/profile1/640/800';" />
+        <img src="assets/profile-2.jpg" alt="Profil 2" loading="lazy"
+             onerror="this.onerror=null;this.src='https://picsum.photos/seed/profile2/640/800';" />
+        <img src="assets/profile-3.jpg" alt="Profil 3" loading="lazy"
+             onerror="this.onerror=null;this.src='https://picsum.photos/seed/profile3/640/800';" />
+      </div>
+    </div>
+  </section>
+
+  <section id="resume" class="section container">
+    <header class="section-header reveal">
+      <h2 class="section-title">Resume / CV</h2>
+      <p class="section-subtitle">Pratinjau CV dalam PDF</p>
+    </header>
+
+    <div class="pdf-embed reveal" role="group" aria-label="Embed PDF Resume">
+       Ganti assets/resume.pdf dengan file Anda 
+      <iframe title="Resume PDF" src="assets/resume.pdf#view=FitH" loading="lazy"></iframe>
+      <p class="pdf-fallback">
+        Jika PDF tidak muncul, <a href="assets/resume.pdf" target="_blank" rel="noopener">buka CV di tab baru</a>.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects" class="section container">
+    <header class="section-header reveal">
+      <h2 class="section-title">Projects / Works</h2>
+      <p class="section-subtitle">Karya saat di Universitas Airlangga</p>
+    </header>
+
+    <div class="projects-grid">
+       Proyek 1 
+      <article class="card reveal">
+        <div class="card-media">
+          <img src="assets/project1-1.jpg" alt="Proyek 1 - Gambar 1"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/unair1/800/600';" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Sistem Informasi Kegiatan Kampus</h3>
+          <p class="card-desc">Aplikasi web untuk mengelola event kampus, pendaftaran, dan publikasi.</p>
+          <div class="card-actions">
+            <a href="https://drive.google.com/xxxxxxxx" class="btn small" target="_blank" rel="noopener">GDrive</a>
+            <button class="btn small outline open-project"
+              aria-haspopup="dialog" aria-controls="project-modal"
+              data-title="Sistem Informasi Kegiatan Kampus"
+              data-desc="Web app untuk manajemen event, tiket, dan publikasi."
+              data-images="[&quot;assets/project1-1.jpg&quot;,&quot;assets/project1-2.jpg&quot;,&quot;assets/project1-3.jpg&quot;]">
+              Lihat Detail
+            </button>
+          </div>
+        </div>
+      </article>
+
+       Proyek 2 
+      <article class="card reveal">
+        <div class="card-media">
+          <img src="assets/project2-1.jpg" alt="Proyek 2 - Gambar 1"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/unair2/800/600';" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Dashboard Analitik Perpustakaan</h3>
+          <p class="card-desc">Dashboard interaktif untuk memantau peminjaman buku & tren pengunjung.</p>
+          <div class="card-actions">
+            <a href="https://drive.google.com/xxxxxxxx" class="btn small" target="_blank" rel="noopener">GDrive</a>
+            <button class="btn small outline open-project"
+              aria-haspopup="dialog" aria-controls="project-modal"
+              data-title="Dashboard Analitik Perpustakaan"
+              data-desc="Visualisasi data peminjaman, rekomendasi, dan statistik kunjungan."
+              data-images="[&quot;assets/project2-1.jpg&quot;,&quot;assets/project2-2.jpg&quot;]">
+              Lihat Detail
+            </button>
+          </div>
+        </div>
+      </article>
+
+       Proyek 3 
+      <article class="card reveal">
+        <div class="card-media">
+          <img src="assets/project3-1.jpg" alt="Proyek 3 - Gambar 1"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/unair3/800/600';" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Kampanye Kesehatan Digital</h3>
+          <p class="card-desc">Microsite edukasi kesehatan dengan kuis interaktif dan video pendek.</p>
+          <div class="card-actions">
+            <a href="https://drive.google.com/xxxxxxxx" class="btn small" target="_blank" rel="noopener">GDrive</a>
+            <button class="btn small outline open-project"
+              aria-haspopup="dialog" aria-controls="project-modal"
+              data-title="Kampanye Kesehatan Digital"
+              data-desc="Konten edukatif, kuis, dan pelaporan dampak kampanye."
+              data-images="[&quot;assets/project3-1.jpg&quot;,&quot;assets/project3-2.jpg&quot;,&quot;assets/project3-3.jpg&quot;]">
+              Lihat Detail
+            </button>
+          </div>
+        </div>
+      </article>
+
+       (Opsional) Proyek 4/5 bisa ditambah dengan pola yang sama 
+    </div>
+  </section>
+
+  <section id="reflections" class="section container">
+    <header class="section-header reveal">
+      <h2 class="section-title">Reflections</h2>
+      <p class="section-subtitle">Perjalanan belajar, tantangan, dan highlight</p>
+    </header>
+    <div class="prose reveal">
+      <p>
+        Tulis refleksi singkat tentang pengalaman belajar Anda di Universitas Airlangga:
+        apa tantangan terbesar, pelajaran terpenting, momen berkesan, dan rencana pengembangan diri ke depan.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact" class="section container">
+    <header class="section-header reveal">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-subtitle">Email, media sosial, dan WhatsApp</p>
+    </header>
+
+    <div class="grid-2 reveal">
+      <form id="contact-form" class="card form" aria-labelledby="contact-title">
+        <h3 id="contact-title" class="card-title">Kirim Pesan</h3>
+        <label>
+          <span>Nama</span>
+          <input type="text" name="name" placeholder="Nama Anda" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="email@contoh.com" required />
+        </label>
+        <label>
+          <span>Pesan</span>
+          <textarea name="message" rows="5" placeholder="Tulis pesan..." required></textarea>
+        </label>
+        <button type="submit" class="btn primary">Kirim via Email</button>
+        <p class="form-hint">Pengiriman menggunakan mailto (klien email Anda).</p>
+      </form>
+
+      <aside class="card contacts">
+        <h3 class="card-title">Info Kontak</h3>
+        <ul class="contact-list">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12.713L.015 3h23.97zM0 5.383v13.234l7.803-6.616zM9.67 13.22L12 15.09l2.33-1.87L24 20.383H0zM16.197 12l7.803 6.617V5.383z"/></svg>
+            <a href="mailto:email@contoh.com">email@contoh.com</a>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.52 3H3.48A1.48 1.48 0 0 0 2 4.48v15.04C2 20.32 2.68 21 3.48 21h17.04c.8 0 1.48-.68 1.48-1.48V4.48C22 3.68 21.32 3 20.52 3zM8.5 18H5.75V9.75H8.5V18zM7.12 8.57c-.88 0-1.6-.72-1.6-1.6c0-.88.72-1.6 1.6-1.6c.88 0 1.6.72 1.6 1.6c0 .88-.72 1.6-1.6 1.6zM18.25 18H15.5v-4.15c0-.99-.02-2.27-1.38-2.27c-1.38 0-1.59 1.08-1.59 2.2V18H9.75V9.75h2.64v1.13h.04c.37-.7 1.26-1.43 2.6-1.43c2.78 0 3.3 1.83 3.3 4.2V18z"/></svg>
+            <a href="https://www.linkedin.com/in/username" target="_blank" rel="noopener">LinkedIn</a>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.52 3H3.48A1.48 1.48 0 0 0 2 4.48v15.04C2 20.32 2.68 21 3.48 21h17.04c.8 0 1.48-.68 1.48-1.48V4.48C22 3.68 21.32 3 20.52 3zM6.6 7.2h10.8c.77 0 1.4.63 1.4 1.4v6.8c0 .77-.63 1.4-1.4 1.4H6.6c-.77 0-1.4-.63-1.4-1.4V8.6c0-.77.63-1.4 1.4-1.4zm2.84 2.1a.6.6 0 0 0-.54.35c-.25.55-.68 1.68-.8 1.97c-.12.3.06.65.38.7l1.07.17c.15.02.27.12.32.26l.47 1.27a.6.6 0 0 0 .95.26c.49-.38 1.23-.99 1.92-1.7c.69-.7 1.29-1.45 1.66-1.95a.6.6 0 0 0-.21-.9l-1.16-.67a.6.6 0 0 0-.58.01l-.9.51a.37.37 0 0 1-.36 0l-1.17-.66a.6.6 0 0 0-.29-.07z"/></svg>
+            <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp</a>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Nama Anda · Dibuat dengan ❤</p>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Kembali ke atas">↑</button>
+
+   Modal Proyek 
+  <dialog id="project-modal" class="modal" aria-labelledby="modal-title">
+    <div class="modal-content" role="document">
+      <button class="modal-close" aria-label="Tutup">✕</button>
+      <header class="modal-header">
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc" class="muted"></p>
+      </header>
+      <div class="modal-gallery">
+        <button class="carousel-btn prev" aria-label="Sebelumnya">‹</button>
+        <img id="modal-image" alt="Gambar proyek" />
+        <button class="carousel-btn next" aria-label="Berikutnya">›</button>
+      </div>
+      <div class="modal-dots" id="modal-dots" role="tablist" aria-label="Slide selector"></div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

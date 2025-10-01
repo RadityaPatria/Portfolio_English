@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portofolio | Nama Anda</title>
+    <meta name="description" content="Portofolio interaktif: Home, About, Resume, Projects, Reflections, Contact." />
+    <link rel="preload" href="./assets/hero.jpg" as="image" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true">
+      <div id="scrollProgress" class="scroll-progress-bar"></div>
+    </div>
+
+    <a class="skip-to-content" href="#home">Lewati ke konten</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="Kembali ke Home">
+          <img src="./assets/profile.jpg" alt="Foto profil" class="brand-avatar" />
+          <span class="brand-name">Nama Anda</span>
+        </a>
+
+        <button class="icon-btn md-hidden" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Buka menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
+        </button>
+
+        <nav id="siteNav" class="site-nav" aria-label="Navigasi utama">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#resume" class="nav-link">Resume</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#reflections" class="nav-link">Reflections</a>
+          <a href="#contact" class="nav-link">Contact</a>
+          <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Ganti tema">
+            <span class="sr-only">Ganti tema</span>
+            <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.76 4.84l-1.8-1.79l-1.41 1.41l1.79 1.8zM1 13h3v-2H1zm10 10h2v-3h-2zM4.95 19.07l1.41 1.41l1.8-1.79l-1.41-1.41zM13 1h-2v3h2zm7.24 4.46l-1.41-1.41l-1.79 1.8l1.41 1.41zM20 11v2h3v-2zm-8 6a5 5 0 0 1 0-10a5 5 0 0 0 0 10zm7.05 2.07l-1.8-1.79l-1.41 1.41l1.79 1.8z"/></svg>
+            <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.742 13.045A8.5 8.5 0 0 1 10.955 3.258a8.001 8.001 0 1 0 9.787 9.787Z"/></svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="site-main">
+      <section class="section hero" aria-labelledby="hero-title" data-section>
+        <div class="container hero-grid">
+          <div class="hero-copy" data-reveal>
+            <h1 id="hero-title" class="title text-balance">
+              Selamat datang! Saya <span class="text-primary">Nama Anda</span>.
+            </h1>
+            <p class="lead text-pretty">
+              “Belajar adalah perjalanan seumur hidup — saya membangun, bereksperimen, dan berbagi.”
+            </p>
+            <p class="muted">
+              Mahasiswa Universitas Airlangga — fokus pada [jurusan utama] dengan minat pada [minat 1], [minat 2], dan [minat 3].
+            </p>
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+              <a href="#about" class="btn btn-ghost">Tentang Saya</a>
+            </div>
+          </div>
+          <div class="hero-media tilt" data-tilt data-tilt-strength="10" data-reveal>
+            <img src="./assets/hero.jpg" alt="Foto hero HD" class="hero-img tilt-target" loading="eager" />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section alt" aria-labelledby="about-title" data-section>
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <h2 id="about-title" class="section-title">About</h2>
+            <p class="muted">Biografi singkat, jurusan, minat, dan tujuan.</p>
+          </header>
+
+          <div class="about-grid">
+            <article class="about-card" data-reveal>
+              <h3 class="card-title">Biografi</h3>
+              <p>
+                Saya adalah mahasiswa <strong>[Program Studi]</strong> di <strong>Universitas Airlangga</strong>.
+                Saya tertarik pada [bidang] dan suka membangun proyek yang berdampak. Target saya:
+                lulus tepat waktu, membangun portofolio yang solid, dan berkontribusi pada komunitas.
+              </p>
+              <ul class="tags">
+                <li class="tag">Jurusan: [Jurusan]</li>
+                <li class="tag">Minat: [Minat 1], [Minat 2]</li>
+                <li class="tag">Goals: [Goal 1], [Goal 2]</li>
+              </ul>
+              <div class="links">
+                <a href="https://www.youtube.com/watch?v=xxxx" target="_blank" rel="noreferrer" class="link">Video Perkenalan</a>
+                <a href="https://www.linkedin.com/in/username" target="_blank" rel="noreferrer" class="link">LinkedIn</a>
+              </div>
+            </article>
+
+            <div class="about-gallery" data-reveal>
+              <img src="./assets/profile.jpg" alt="Potret diri" class="about-photo" loading="lazy" />
+              <img src="/placeholder.jpg" alt="Momen di kampus" class="about-photo" loading="lazy" />
+              <img src="/placeholder.jpg" alt="Kolase proyek" class="about-photo" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="resume" class="section" aria-labelledby="resume-title" data-section>
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <h2 id="resume-title" class="section-title">Resume / CV</h2>
+            <p class="muted">Sematkan PDF CV Anda langsung di halaman.</p>
+          </header>
+          <div class="resume-embed" data-reveal>
+            <iframe
+              title="Resume PDF"
+              src="./assets/resume.pdf"
+              class="resume-frame"
+            ></iframe>
+            <p class="muted small">
+              Jika PDF tidak tampil, <a href="./assets/resume.pdf" target="_blank" rel="noreferrer" class="link">buka CV di tab baru</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section alt" aria-labelledby="projects-title" data-section>
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <h2 id="projects-title" class="section-title">Projects / Works</h2>
+            <p class="muted">3–5 karya semasa di Universitas Airlangga.</p>
+          </header>
+
+          <div class="filters" role="tablist" aria-label="Filter proyek" data-reveal>
+            <button class="chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="chip" data-filter="web" role="tab" aria-selected="false">Web</button>
+            <button class="chip" data-filter="ui" role="tab" aria-selected="false">UI</button>
+            <button class="chip" data-filter="data" role="tab" aria-selected="false">Data</button>
+          </div>
+
+          <div class="projects-grid">
+            <article class="card project tilt" data-tags="web,ui" data-reveal>
+              <img src="./assets/project-1a.jpg" alt="Tangkapan layar Proyek 1" class="card-img" loading="lazy" />
+              <div class="card-body">
+                <h3 class="card-title">Proyek 1 — Judul</h3>
+                <p class="card-text">Deskripsi singkat proyek: tujuan, peran Anda, dan teknologi yang digunakan.</p>
+                <ul class="tags">
+                  <li class="tag">HTML</li>
+                  <li class="tag">CSS</li>
+                  <li class="tag">JS</li>
+                </ul>
+                <div class="card-actions">
+                  <button
+                    class="btn btn-primary btn-slideshow"
+                    data-images="./assets/project-1a.jpg,./assets/project-1b.jpg"
+                  >Lihat Slideshow</button>
+                  <a href="https://drive.google.com/..." class="btn btn-ghost" target="_blank" rel="noreferrer">GDrive</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card project tilt" data-tags="ui" data-reveal>
+              <img src="./assets/project-2a.jpg" alt="Tangkapan layar Proyek 2" class="card-img" loading="lazy" />
+              <div class="card-body">
+                <h3 class="card-title">Proyek 2 — Judul</h3>
+                <p class="card-text">Deskripsi singkat proyek atau tugas kuliah yang menarik.</p>
+                <ul class="tags">
+                  <li class="tag">UI</li>
+                  <li class="tag">A11y</li>
+                  <li class="tag">Performance</li>
+                </ul>
+                <div class="card-actions">
+                  <button
+                    class="btn btn-primary btn-slideshow"
+                    data-images="./assets/project-2a.jpg"
+                  >Lihat Slideshow</button>
+                  <a href="#" class="btn btn-ghost" target="_blank" rel="noreferrer">Link</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card project tilt" data-tags="data,web" data-reveal>
+              <img src="./assets/project-3a.jpg" alt="Tangkapan layar Proyek 3" class="card-img" loading="lazy" />
+              <div class="card-body">
+                <h3 class="card-title">Proyek 3 — Judul</h3>
+                <p class="card-text">Deskripsi singkat dampak/hasil yang dicapai.</p>
+                <ul class="tags">
+                  <li class="tag">React</li>
+                  <li class="tag">API</li>
+                  <li class="tag">SWR</li>
+                </ul>
+                <div class="card-actions">
+                  <button
+                    class="btn btn-primary btn-slideshow"
+                    data-images="./assets/project-3a.jpg"
+                  >Lihat Slideshow</button>
+                  <a href="#" class="btn btn-ghost" target="_blank" rel="noreferrer">Demo</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="reflections" class="section" aria-labelledby="reflections-title" data-section>
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <h2 id="reflections-title" class="section-title">Reflections</h2>
+            <p class="muted">Catatan perjalanan belajar, tantangan, dan highlight.</p>
+          </header>
+          <div class="timeline" data-reveal>
+            <div class="timeline-item">
+              <div class="dot"></div>
+              <div class="content collapsible" data-open="false">
+                <h3 class="collapsible-trigger" tabindex="0" role="button" aria-expanded="false">Semester X — Pembelajaran Inti</h3>
+                <p>Ringkas pengalaman dan pelajaran paling berharga yang Anda dapatkan.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="dot"></div>
+              <div class="content collapsible" data-open="false">
+                <h3 class="collapsible-trigger" tabindex="0" role="button" aria-expanded="false">Proyek Tantangan</h3>
+                <p>Uraikan tantangan teknis/non-teknis dan bagaimana Anda mengatasinya.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="dot"></div>
+              <div class="content collapsible" data-open="false">
+                <h3 class="collapsible-trigger" tabindex="0" role="button" aria-expanded="false">Highlight</h3>
+                <p>Prestasi, kompetisi, atau momen yang berkesan selama di UNAIR.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt" aria-labelledby="contact-title" data-section>
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <h2 id="contact-title" class="section-title">Contact</h2>
+            <p class="muted">Email, sosial media, atau WhatsApp.</p>
+          </header>
+
+          <div class="contact-grid" data-reveal>
+            <form id="contactForm" class="card contact-form" aria-label="Form kontak">
+              <div class="field">
+                <label for="name">Nama</label>
+                <input id="name" name="name" type="text" placeholder="Nama Anda" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="email@contoh.com" required />
+              </div>
+              <div class="field">
+                <label for="message">Pesan</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Kirim</button>
+                <button type="reset" class="btn btn-ghost">Reset</button>
+              </div>
+              <p class="muted small">Form ini membuka mailto agar mudah digunakan tanpa backend.</p>
+            </form>
+
+            <aside class="card contact-info">
+              <h3 class="card-title">Info Kontak</h3>
+              <ul class="list">
+                <li><strong>Email:</strong> <a class="link" href="mailto:email@contoh.com">email@contoh.com</a></li>
+                <li><strong>LinkedIn:</strong> <a class="link" href="https://www.linkedin.com/in/username" target="_blank" rel="noreferrer">linkedin.com/in/username</a></li>
+                <li><strong>WhatsApp:</strong> <a class="link" href="https://wa.me/628XXXXXXXXXX" target="_blank" rel="noreferrer">+62 8xx-xxxx-xxxx</a></li>
+              </ul>
+              <div class="socials">
+                <a class="icon-link" href="https://github.com/username" aria-label="GitHub" target="_blank" rel="noreferrer">
+                  <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.21.68-.47v-1.64C6.73 19.91 6.14 18 6.14 18c-.45-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.61.07-.61c1 .07 1.53 1.03 1.53 1.03c.9 1.53 2.36 1.09 2.94.83c.09-.65.35-1.09.63-1.34C7.9 16.14 5 15.2 5 10.86c0-1.14.39-2.07 1.03-2.8c-.1-.25-.45-1.29.1-2.68c0 0 .84-.27 2.75 1.03c.8-.22 1.66-.33 2.52-.34c.86.01 1.72.12 2.52.34c1.91-1.3 2.75-1.03 2.75-1.03c.55 1.39.2 2.43.1 2.68c.64.73 1.03 1.66 1.03 2.8c0 4.35-2.9 5.27-5.67 5.55c.36.31.68.92.68 1.86v2.75c0 .26.18.56.69.47A10 10 0 0 0 12 2"/></svg>
+                </a>
+                <a class="icon-link" href="https://www.linkedin.com/in/username" aria-label="LinkedIn" target="_blank" rel="noreferrer">
+                  <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14M8.34 17.34V10.9H6.1v6.44h2.24m-1.12-7.34c.72 0 1.31-.59 1.31-1.31c0-.72-.59-1.31-1.31-1.31c-.72 0-1.31.59-1.31 1.31c0 .72.59 1.31 1.31 1.31M18 17.34v-3.6c0-1.93-1.03-2.83-2.4-2.83c-1.11 0-1.61.61-1.88 1.04v-0.89h-2.24c.03.58 0 6.44 0 6.44h2.24v-3.6c0-.19.01-.39.07-.53c.15-.39.49-.79 1.07-.79c.76 0 1.06.6 1.06 1.48v3.44z"/></svg>
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <button id="backToTop" class="back-to-top" aria-label="Kembali ke atas">
+      ↑
+    </button>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Tampilan gambar proyek">
+      <div class="lightbox-backdrop" data-close></div>
+      <figure class="lightbox-body" role="group" aria-roledescription="slideshow">
+        <img id="lightboxImg" src="/placeholder.svg" alt="Gambar proyek" />
+        <figcaption id="lightboxCaption" class="muted small"></figcaption>
+        <button class="icon-btn lightbox-prev" id="prevBtn" aria-label="Sebelumnya">‹</button>
+        <button class="icon-btn lightbox-next" id="nextBtn" aria-label="Berikutnya">›</button>
+        <button class="icon-btn lightbox-close" id="closeBtn" aria-label="Tutup">✕</button>
+      </figure>
+    </div>
+
+    <button id="prevSection" class="section-nav prev" aria-label="Section sebelumnya">‹</button>
+    <button id="nextSection" class="section-nav next" aria-label="Section berikutnya">›</button>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="muted small">© <span id="year"></span> Nama Anda — Universitas Airlangga</p>
+        <a href="#home" class="link">Kembali ke atas</a>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
